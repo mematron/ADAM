@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="ADAM icon">
+
 # ADAM
 This was made for the Apple Overnight Visuals Team (iKnghts) as a funny way to 
 let someone know that a software restore computer should not be accessed 
